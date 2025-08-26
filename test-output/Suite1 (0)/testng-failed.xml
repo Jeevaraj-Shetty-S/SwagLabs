@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite1 (0)]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Testng(failed)">
+    <classes>
+      <class name="testcases.LoginTestCase">
+        <methods>
+          <include name="sett"/>
+          <include name="loggs"/>
+        </methods>
+      </class> <!-- testcases.LoginTestCase -->
+    </classes>
+  </test> <!-- Testng(failed) -->
+</suite> <!-- Failed suite [Suite1 (0)] -->
